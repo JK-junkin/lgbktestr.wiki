@@ -25,4 +25,4 @@ lgbktestr::test_logbook(file = "your/file.foo",  # set file path
 1. 空間データは図示してくれる。  
 
 ## ワークフロー
-![ワークフロー](https://github.com/JK-junkin/lgbktestr/blob/master/data-raw/img_flow.png)
+改定中:construction:
